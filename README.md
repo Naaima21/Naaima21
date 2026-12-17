@@ -24,9 +24,6 @@ I'm a passionate Frontend Developer who enjoys creating responsive, user-friendl
 
 ## 🛠️ Tech Stack
 
-<details>
-<summary><b>💻 Click to Explore My Skills</b></summary>
-
 ### Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -39,8 +36,6 @@ I'm a passionate Frontend Developer who enjoys creating responsive, user-friendl
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-
-</details>
 
 ---
 
@@ -56,18 +51,12 @@ I'm a passionate Frontend Developer who enjoys creating responsive, user-friendl
 
 ---
 
-## 📊 GitHub Stats
+## 📜 Certifications
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Naaima21&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naaima21&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Naaima21&theme=tokyonight" alt="GitHub streak" />
-</p>
+| Certificate | Issuer | Date | Credential |
+| --- | --- | --- | --- |
+| **Meta Front-End Developer** | Meta | Nov 2026 | [View Certificate](https://www.coursera.org/account/accomplishments/specialization/BME0OKOS5S4I) |
+| **Responsive Web Design** | freeCodeCamp | Jul 2026 | [View Certificate](https://freecodecamp.org/certification/fcc-23dd655e-bcf0-4119-af26-1993a352cf25/responsive-web-design-v9) |
 
 ---
 
