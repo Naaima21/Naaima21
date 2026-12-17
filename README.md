@@ -1,84 +1,75 @@
-# Hi, I'm Naaima! 👋
+# 👋 Hi, I'm Naaima!
 
 ### 💻 Frontend Developer | HTML | CSS | JavaScript | React.js
 
-I'm a passionate Frontend Developer who enjoys building responsive, user-friendly, and interactive web applications.
+I'm a passionate Frontend Developer who loves creating responsive, user-friendly, and interactive web applications.
 
-I love turning ideas into functional websites and continuously improving my development skills through hands-on projects.
-
-- 🌱 Currently revising JavaScript and learning React.js.
-- 💻 Building responsive web applications.
-- 🎯 Interested in Frontend Development and Software Testing.
-- 🚀 Improving my skills through practical projects.
-- 📍 Based in Pakistan.
+- 🌱 Currently improving my JavaScript and learning React.js.
+- 💻 Building real-world frontend projects.
+- 🎯 Interested in Frontend Development.
+- 🚀 Always learning and improving my skills.
+- 📍 Pakistan
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Languages & Tools
 
-**Frontend Development**
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React.js 
-- Responsive Web Design
-
-**Tools & Platforms**
-
-- Git & GitHub
-- VS Code
-- Netlify
-- GitHub Pages
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode,netlify](https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode,netlify)" />
+\</p>
 
 ---
 
 ### 🚀 Featured Projects
 
-**1. E-commerce Admin Dashboard**
+**🛒 E-commerce Admin Dashboard**
 
-An admin dashboard with product management, order tracking, analytics, and other useful features.
+Admin dashboard featuring product management, order tracking and analytics.
 
-🔗 [View Repository](https://github.com/Naaima21/E-commerce-Admin-Dashboard)
+[View Project](https://github.com/Naaima21/E-commerce-Admin-Dashboard)
 
-**2. Business Website**
+**🌐 Business Website**
 
-A responsive business website built using frontend technologies.
+Responsive business website built with frontend technologies.
 
-🔗 [View Repository](https://github.com/Naaima21/business-website)
+[View Project](https://github.com/Naaima21/business-website)
 
-**3. Expense Tracker**
+**💰 Expense Tracker**
 
-A web application for managing expenses, budgets, and transactions.
+Track expenses, manage budgets and organize transactions.
 
-🔗 [View Repository](https://github.com/Naaima21/expense-tracker-)
+[View Project](https://github.com/Naaima21/expense-tracker-)
 
-**4. Currency Converter**
+**🎬 Movie Search App**
 
-A JavaScript application for converting currencies.
+Search movies and explore movie information.
 
-🔗 [View Repository](https://github.com/Naaima21/currency-converter)
+[View Project](https://github.com/Naaima21/Movie-Search-App)
 
-**5. Movie Search App**
+**💱 Currency Converter**
 
-A movie discovery application with search and filtering functionality.
+Currency conversion application built using JavaScript.
 
-🔗 [View Repository](https://github.com/Naaima21/Movie-Search-App)
+[View Project](https://github.com/Naaima21/currency-converter)
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Stats
 
-![GitHub Profile](https://github-readme-stats.vercel.app/api?username=Naaima21&show_icons=true&theme=tokyonight)
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=Naaima21&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Naaima21\&show_icons=true\&theme=tokyonight)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Naaima21&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Naaima21\&layout=compact\&theme=tokyonight)" height="165" /> \</p>
+
+---
+
+### 🔥 GitHub Streak
+
+\<p>   \<img src="[https://streak-stats.demolab.com?user=Naaima21&theme=tokyonight](https://streak-stats.demolab.com?user=Naaima21\&theme=tokyonight)" /> \</p>
 
 ---
 
 ### 📫 Connect With Me
 
-- GitHub: [@Naaima21](https://github.com/Naaima21)
+
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-I'm always learning, building, and improving my development skills.
+⭐ *Thanks for visiting my profile! Keep learning, keep building.*
